@@ -1,0 +1,23 @@
+# Dados locais (não subir arquivos grandes)
+*.parquet
+*.csv
+*.feather
+*.arrow
+data/
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
